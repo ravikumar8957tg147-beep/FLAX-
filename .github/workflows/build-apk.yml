@@ -22,7 +22,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-
+      - name: Install ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
       - name: Prepare web folder
         run: |
           mkdir -p www
